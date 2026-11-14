@@ -12,7 +12,7 @@ let currentRoundScore = 0;
 
 let dingSFX = new Audio('./assets/sound/ding.mp3');
 
-function initialize(){
+function initialize() {
   loadQuestion(dataset[currentRound]);
 
   // Click event for each card
@@ -21,7 +21,7 @@ function initialize(){
   })
 }
 
-function toggleCard(card){
+function toggleCard(card) {
   {
     let correctSFX = new Audio('./assets/sound/correct.wav');
 
@@ -39,29 +39,40 @@ function toggleCard(card){
   }
 }
 
-function loadQuestion(data){
+function loadQuestion(data) {
   let questionElement = document.getElementById('question');
-  questionElement.textContent = `${data.question}`;
+  questionElement.textContent = data.question;
 
   data.answers.forEach((answer, index) => {
+    if (cards[index]) {
+      const card = cards[index];
+      const backSpans = card.querySelectorAll('.card-back span');
+      const rank = card.querySelector('.rank');
 
-    if(cards[index]){
-      const backSpans = cards[index].querySelectorAll('.card-back span');
-      if (backSpans.length >=2) {
+      // Check if the answer has data
+      const hasAnswer = answer.text != null && answer.text.trim() !== '';
+
+      if (hasAnswer) {
         backSpans[0].textContent = answer.text;
         backSpans[1].textContent = answer.points;
-        cards[index].dataset.points = answer.points;
-      }
-
-      if(answer.text != null){
-        let rank = cards[index].querySelector('.rank');
         rank.textContent = index + 1;
+
+        card.dataset.points = answer.points;
+        card.style.visibility = 'visible';
+      } else {
+        // Clear card if there is no answer
+        backSpans[0].textContent = '';
+        backSpans[1].textContent = '';
+        rank.textContent = '';
+
+        delete card.dataset.points;
+        card.style.visibility = 'hidden';
       }
     }
-  })
+  });
 }
 
-function updateScoreDisplay(){
+function updateScoreDisplay() {
   document.querySelector('.team1-score').textContent = team1Score;
   document.querySelector('.team2-score').textContent = team2Score;
   document.querySelector('.round-score').textContent = currentRoundScore;
@@ -77,12 +88,12 @@ document.getElementById('reset-game').addEventListener('click', resetGame);
 document.getElementById('get-points').addEventListener('click', winSFX);
 document.getElementById('theme-sound').addEventListener('click', themeSFX);
 
-function winSFX(){
+function winSFX() {
   let getPointsSFX = new Audio("./assets/sound/get-points.wav");
   getPointsSFX.play();
 }
 
-function themeSFX(){
+function themeSFX() {
   let themeSound = new Audio("./assets/sound/theme.wav");
   themeSound.play();
 }
@@ -101,21 +112,21 @@ function addScoreToTeam2() {
   updateScoreDisplay();
 }
 
-function nextRound(){
+function nextRound() {
   currentRound++;
 
   if (currentRound >= dataset.length) {
     currentRound = 0; // or stop the game / show a message
     alert("End of Game")
   }
-  
+
   resetRound();
-  
+
   // Load next question
   loadQuestion(dataset[currentRound]);
 }
 
-function resetRound(){
+function resetRound() {
   // Reset flipped cards
   cards.forEach(card => card.classList.remove('flipped'));
 
@@ -124,7 +135,7 @@ function resetRound(){
   updateScoreDisplay();
 }
 
-function resetGame(){
+function resetGame() {
   resetRound();
 
   team1Score = 0;
@@ -137,12 +148,12 @@ function resetGame(){
   loadQuestion(dataset[currentRound]);
 }
 
-function wrongAnswer(){
+function wrongAnswer() {
   let wrongSFX = new Audio('./assets/sound/wrong.wav');
   wrongSFX.play();
 
   let wrongElement = document.getElementById('wrong-x');
-  
+
   wrongElement.style.display = "block";
 
   setTimeout(() => {

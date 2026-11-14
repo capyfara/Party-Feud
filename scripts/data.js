@@ -13,107 +13,99 @@ export const roundsData = [
       { text: null, points: null }
     ]
   },
+
+  // "Fill in the blank: Ilaw ng _______"
   {
     id: 1,
-    question: "Ano ang madalas bilin ng mga magulang sa anak na hindi dapat sayangin?",
+    question: "ROUND 1",
     answers: [
-      { text: "PAGKAIN", points: 30 },
-      { text: "PERA", points: 25 },
-      { text: "TUBIG", points: 20 },
-      { text: "KURYENTE", points: 15 },
-      { text: "ORAS", points: 12 },
-      { text: "BUHAY", points: 8 },
+      { text: "TAHANAN", points: 75 },
+      { text: "KUWARTO", points: 6 },
+      { text: "BANYO", points: 5 },
+      { text: "POSTE", points: 4 },
+      { text: "SASAKYAN", points: 5 },
+      { text: "CELLPHONE", points: 3 },
       { text: null, points: null },
       { text: null, points: null }
     ]
   },
+
+  // "Ano ang nawawasak o nasisira kapag may malakas na bagyo?"
   {
     id: 2,
-    question: "Ano ang gustong baguhin ng babae sa kanyang asawa?",
+    question: "ROUND 2",
     answers: [
-      { text: "DAMIT", points: 48 },
-      { text: "PAG-UUGALI", points: 25 },
-      { text: "ITSURA", points: 5 },
-      { text: "PAG-UWI NG GABI", points: 4 },
-      { text: "EATING-HABITS", points: 3 },
-      { text: "TRABAHO", points: 3 },
+      { text: "BAHAY", points: 74 },
+      { text: "TANIM/PUNO", points: 17 },
+      { text: "TULAY/KALSADA", points: 5 },
+      { text: "BILLBOARD/SIGNAGE", points: 3 },
+      { text: null, points: null },
+      { text: null, points: null },
       { text: null, points: null },
       { text: null, points: null }
     ]
   },
 
+  // "Fill in the blank: Hindi ako makikipagdate sa taong may masamang _____"
   {
     id: 3,
-    question: "Anong bagay na kinakatakutan mo hanggang sa pagtanda?",
+    question: "ROUND 3",
     answers: [
-      { text: "MADILIM", points: 26 },
-      { text: "IPIS", points: 25 },
-      { text: "MATATAAS NA LUGAR", points: 17 },
-      { text: "CLOWNS", points: 12 },
-      { text: "KAMATAYAN", points: 5 },
-      { text: "DAGA", points: 3 },
+      { text: "UGALI", points: 35 },
+      { text: "AMOY", points: 29 },
+      { text: "BALAK", points: 17 },
+      { text: "ITSURA", points: 5 },
+      { text: "BACKGROUND", points: 6 },
+      { text: "BISYO", points: 3 },
       { text: null, points: null },
       { text: null, points: null }
     ]
   },
 
+  //"Kapag sinabi mo sa iyong office mates 'Magbabakasyon ako', ano kaya ang susunod nilang itatanong sa iyo?"
   {
     id: 4,
-    question: "Anong araw ang inaabangan ng mga bata?",
+    question: "ROUND 4",
     answers: [
-      { text: "CHRISTMAS", points: 35 },
-      { text: "SATURDAY", points: 18 },
-      { text: "BIRTHDAY", points: 16 },
-      { text: "WALANG PASOK", points: 12 },
-      { text: "FRIDAY", points: 10 },
-      { text: "HALLOWEEN", points: 2 },
+      { text: "SAAN?", points: 48 },
+      { text: "HANGGANG KAILAN?", points: 17 },
+      { text: "SINONG KASAMA?", points: 16 },
+      { text: "BAKIT?", points: 17 },
+      { text: "KAILAN?", points: 4 },
+      { text: null, points: null },
       { text: null, points: null },
       { text: null, points: null }
     ]
   },
 
+  // {
+  //   id: 5,
+  //   question: "Kung gusto mong maging cheerleader, dapat magaling ka'ng _____",
+  //   answers: [
+  //     { text: "SUMAYAW", points: 45 },
+  //     { text: "MAG-TUMBLING", points: 23 },
+  //     { text: "TUMALON", points: 11 },
+  //     { text: "MAG-SPLIT", points: 5 },
+  //     { text: "SUMIGAW/CHEER", points: 3 },
+  //     { text: "MAG-BEND", points: 3 },
+  //     { text: null, points: null },
+  //     { text: null, points: null }
+  //   ]
+  // },
+
+  // "Magbigay ng bansa na ang name ay nagsisimula sa letter M?"
   {
     id: 5,
-    question: "Anong okasyon nagbibigay ng bulaklak?",
+    question: "FINAL ROUND",
     answers: [
-      { text: "VALENTINE'S DAY", points: 32 },
-      { text: "SA PATAY", points: 22 },
-      { text: "ANNIVERSARY", points: 14 },
-      { text: "BIRTHDAY", points: 13 },
-      { text: "MOTHER'S DAY", points: 12 },
-      { text: "GRADUATION", points: 4 },
-      { text: null, points: null },
+      { text: "MALAYSIA", points: 44 },
+      { text: "MEXICO", points: 18 },
+      { text: "MYANMAR", points: 13 },
+      { text: "MOROCCO", points: 9 },
+      { text: "MONGOLIA", points: 6 },
+      { text: "MALDIVES", points: 3 },
+      { text: "MADAGASCAR", points: 3 },
       { text: null, points: null }
     ]
   },
-
-  {
-    id: 6,
-    question: "Magbigay ng gulay na hindi green",
-    answers: [
-      { text: "CARROT", points: 55 },
-      { text: "POTATO", points: 9 },
-      { text: "TALONG", points: 8 },
-      { text: "KAMATIS", points: 7 },
-      { text: "SINGKAMAS", points: 3 },
-      { text: "MAIS", points: 2 },
-      { text: null, points: null },
-      { text: null, points: null }
-    ]
-  },
-
-  {
-    id: 7,
-    question: "Saan makikita ang buong pangalan ng isang tao?",
-    answers: [
-      { text: "DRIVER'S LICENSE", points: 33 },
-      { text: "JOB APPLICATION", points: 31 },
-      { text: "BIRTH CERTIFICATE", points: 13 },
-      { text: "PASSPORT", points: 11 },
-      { text: "CHECK", points: 11 },
-      { text: "ID", points: 7 },
-      { text: null, points: null },
-      { text: null, points: null }
-    ]
-  }
 ]
