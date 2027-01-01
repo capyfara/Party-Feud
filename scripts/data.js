@@ -14,98 +14,116 @@ export const roundsData = [
     ]
   },
 
-  // "Fill in the blank: Ilaw ng _______"
+  // "Kung nagbebenta ka ng bag online, ano ang posibleng itanong sayo ng customer?"
   {
     id: 1,
     question: "ROUND 1",
     answers: [
-      { text: "TAHANAN", points: 75 },
-      { text: "KUWARTO", points: 6 },
-      { text: "BANYO", points: 5 },
-      { text: "POSTE", points: 4 },
-      { text: "SASAKYAN", points: 5 },
-      { text: "CELLPHONE", points: 3 },
-      { text: null, points: null },
+      { text: "MAGKANO YAN?", points: 49 },
+      { text: "ORIGINAL/LEGIT", points: 14 },
+      { text: "MATIBAY BA", points: 12 },
+      { text: "SIZES", points: 7 },
+      { text: "PWEDENG COD?", points: 4 },
+      { text: "ANO PANG KULAY?", points: 4 },
+      { text: "MAY STOCK PA?", points: 3 },
       { text: null, points: null }
     ]
   },
 
-  // "Ano ang nawawasak o nasisira kapag may malakas na bagyo?"
+  // "Anong salita ang pwedeng magdescribe sa mga magnanakaw sa gobyerno?"
   {
     id: 2,
     question: "ROUND 2",
     answers: [
-      { text: "BAHAY", points: 74 },
-      { text: "TANIM/PUNO", points: 17 },
-      { text: "TULAY/KALSADA", points: 5 },
-      { text: "BILLBOARD/SIGNAGE", points: 3 },
-      { text: null, points: null },
-      { text: null, points: null },
+      { text: "BUWAYA", points: 44 },
+      { text: "KURAKOT", points: 22 },
+      { text: "GAHAMAN/GANID", points: 13 },
+      { text: "HAYOP", points: 7 },
+      { text: "GARAPAL/MAKAPAL", points: 4 },
+      { text: "DEMONYO", points: 2 },
       { text: null, points: null },
       { text: null, points: null }
     ]
   },
 
-  // "Fill in the blank: Hindi ako makikipagdate sa taong may masamang _____"
+  // "Kumpletuhin ang pahayag "Malakas ang _____""
   {
     id: 3,
     question: "ROUND 3",
     answers: [
-      { text: "UGALI", points: 35 },
-      { text: "AMOY", points: 29 },
-      { text: "BALAK", points: 17 },
-      { text: "ITSURA", points: 5 },
-      { text: "BACKGROUND", points: 6 },
-      { text: "BISYO", points: 3 },
-      { text: null, points: null },
+      { text: "ULAN / BAGYO", points: 43 },
+      { text: "HANGIN", points: 24 },
+      { text: "KATAWAN", points: 8 },
+      { text: "TAWA", points: 4 },
+      { text: "KULOG", points: 4 },
+      { text: "BOSES", points: 4 },
+      { text: "PUTOK / AMOY", points: 3 },
       { text: null, points: null }
     ]
   },
 
-  //"Kapag sinabi mo sa iyong office mates 'Magbabakasyon ako', ano kaya ang susunod nilang itatanong sa iyo?"
+  //"Hindi mo gugustuhin magkaroong ng ilong na kagaya ng ilong ng anong hayop?"
   {
     id: 4,
     question: "ROUND 4",
     answers: [
-      { text: "SAAN?", points: 48 },
-      { text: "HANGGANG KAILAN?", points: 17 },
-      { text: "SINONG KASAMA?", points: 16 },
-      { text: "BAKIT?", points: 17 },
-      { text: "KAILAN?", points: 4 },
-      { text: null, points: null },
-      { text: null, points: null },
+      { text: "BABOY", points: 37 },
+      { text: "ASO", points: 19 },
+      { text: "UNGGOY", points: 13 },
+      { text: "ELEPANTE", points: 8 },
+      { text: "KABAYO", points: 6 },
+      { text: "BAKA", points: 5 },
+      { text: "KALABAW", points: 4 },
       { text: null, points: null }
     ]
   },
 
-  // {
-  //   id: 5,
-  //   question: "Kung gusto mong maging cheerleader, dapat magaling ka'ng _____",
-  //   answers: [
-  //     { text: "SUMAYAW", points: 45 },
-  //     { text: "MAG-TUMBLING", points: 23 },
-  //     { text: "TUMALON", points: 11 },
-  //     { text: "MAG-SPLIT", points: 5 },
-  //     { text: "SUMIGAW/CHEER", points: 3 },
-  //     { text: "MAG-BEND", points: 3 },
-  //     { text: null, points: null },
-  //     { text: null, points: null }
-  //   ]
-  // },
-
-  // "Magbigay ng bansa na ang name ay nagsisimula sa letter M?"
+  // "/Name something na mabaho kapag nasunog"
   {
     id: 5,
     question: "FINAL ROUND",
     answers: [
-      { text: "MALAYSIA", points: 44 },
-      { text: "MEXICO", points: 18 },
-      { text: "MYANMAR", points: 13 },
-      { text: "MOROCCO", points: 9 },
-      { text: "MONGOLIA", points: 6 },
-      { text: "MALDIVES", points: 3 },
-      { text: "MADAGASCAR", points: 3 },
+      { text: "PLASTIC", points: 24 },
+      { text: "RUBBER", points: 22 },
+      { text: "BUHOK", points: 10 },
+      { text: "KURYENTE", points: 8 },
+      { text: "BASURA", points: 7 },
+      { text: "SINAING", points: 3 },
+      { text: null, points: null },
+      { text: null, points: null }
+    ]
+  },
+
+  // "Kapag malapit na manganak ang isang babae, bawal na siyang mag _________"
+  {
+    id: 5,
+    question: "FINAL FINAL ROUND",
+    answers: [
+      { text: "KUMAIN NG MARAMI", points: 34 },
+      { text: "GUMALA / MAMASYAL", points: 31 },
+      { text: "MAGTRABAHO / MAPAGOD", points: 15 },
+      { text: "MANIGARILYO", points: 6 },
+      { text: "MAKIPAGTALIK", points: 6 },
+      { text: "UMINOM NG ALAK", points: 4 },
+      { text: null, points: null },
       { text: null, points: null }
     ]
   },
 ]
+
+
+// "/Kung magluluto ka ng fried egg, ano ang gagamitin mo para basagin ang itlog?"
+// {
+//   id: 5,
+//   question: "ROUND 6",
+//   answers: [
+//     { text: "SPOON", points: 69 },
+//     { text: "LID NG BOWL", points: 19 },
+//     { text: "TABLE", points: 7 },
+//     { text: "KAMAY LANG", points: 4 },
+//     { text: null, points: null },
+//     { text: null, points: null },
+//     { text: null, points: null },
+//     { text: null, points: null }
+//   ]
+// },

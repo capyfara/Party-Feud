@@ -9,6 +9,7 @@ const dataset = roundsData;
 
 let currentRound = 0;
 let currentRoundScore = 0;
+let wrongCount = 0;
 
 let dingSFX = new Audio('./assets/sound/ding.mp3');
 
@@ -78,15 +79,32 @@ function updateScoreDisplay() {
   document.querySelector('.round-score').textContent = currentRoundScore;
 }
 
+function doublePoints() {
+  currentRoundScore *= 2;
+  updateScoreDisplay();
+}
+
+function triplePoints() {
+  currentRoundScore *= 3;
+  updateScoreDisplay();
+}
+
 // Add event listeners to buttons
 document.getElementById('team1-add').addEventListener('click', addScoreToTeam1);
 document.getElementById('team2-add').addEventListener('click', addScoreToTeam2);
 document.getElementById('wrong-answer').addEventListener('click', wrongAnswer);
+document.getElementById('reset-x').addEventListener('click', resetX);
 document.getElementById('next-round').addEventListener('click', nextRound);
 document.getElementById('reset-round').addEventListener('click', resetRound);
 document.getElementById('reset-game').addEventListener('click', resetGame);
 document.getElementById('get-points').addEventListener('click', winSFX);
+document.getElementById('double-points').addEventListener('click', doublePoints);
+document.getElementById('triple-points').addEventListener('click', triplePoints);
 document.getElementById('theme-sound').addEventListener('click', themeSFX);
+
+function resetX() {
+  wrongCount = 0;
+}
 
 function winSFX() {
   let getPointsSFX = new Audio("./assets/sound/get-points.wav");
@@ -152,12 +170,32 @@ function wrongAnswer() {
   let wrongSFX = new Audio('./assets/sound/wrong.wav');
   wrongSFX.play();
 
-  let wrongElement = document.getElementById('wrong-x');
+  wrongCount++;
 
-  wrongElement.style.display = "block";
+  let wrongElement = document.getElementById('wrong-x');
+  let wrongElement2 = document.getElementById('wrong-x2');
+  let wrongElement3 = document.getElementById('wrong-x3');
+
+  if (wrongCount == 1) {
+    wrongElement.style.display = "block";
+  }
+  else if (wrongCount == 2) {
+    wrongElement.style.display = "block";
+    wrongElement2.style.display = "block";
+  }
+  else if (wrongCount == 3) {
+    wrongCount = 0; // Reset
+    wrongElement.style.display = "block";
+    wrongElement2.style.display = "block";
+    wrongElement3.style.display = "block";
+  }
+
+  // whats the else block ?
 
   setTimeout(() => {
     wrongElement.style.display = "none";
+    wrongElement2.style.display = "none";
+    wrongElement3.style.display = "none";
   }, 1300); // flashes for 1 second
 
 }

@@ -194,7 +194,7 @@ body {
 
 .game-controls {
   /* margin-top: 50px; */
-  width: 650px;
+  width: 800px;
   height: 40px;
   /* background-color: red; */
   /* overflow: hidden; */
@@ -214,6 +214,28 @@ body {
   display: none;
 }
 
+.container-x {
+  width: 700px;
+  height: 350px;
+  position: absolute;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(1, 1fr);
+  gap: 240px;
+  pointer-events: none;
+}
+
 #wrong-x {
   position: absolute;
+  width: 350px;
+}
+
+#wrong-x2 {
+  position: absolute;
+  width: 350px;
+}
+
+#wrong-x3 {
+  position: absolute;
+  width: 350px;
 }
